@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edisi</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Arima:wght@100..700&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Prociono&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    />
+    <!-- Google Fonts - Inter (for body text, as per previous instructions) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+         .navbar-transparent {
+        background-color: rgba(
+          0,
+          0,
+          0,
+          0.8
+        ) ;
+        padding: 1rem 0; /* Add some vertical padding */
+      }
+
+      .navbar-brand,
+      .navbar-nav .nav-link {
+        color: #ffffff !important; /* White text for better contrast on dark background */
+        font-weight: 500;
+        transition: color 0.3s ease-in-out;
+        border-radius: 0.5rem; /* Rounded corners for links */
+        padding: 0.5rem 1rem; /* Padding for links */
+      }
+
+      .navbar-nav .nav-link:hover {
+        color: #13b31b !important; /* Green on hover */
+        background-color: rgba(
+          255,
+          255,
+          255,
+          0.1
+        ); /* Subtle background on hover */
+      }
+
+      .navbar-brand:hover {
+        color: #13b31b !important; /* Green on hover for brand */
+      }
+
+      /* Style for the toggler icon */
+      .navbar-toggler-icon {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.8%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+      }
+
+      .navbar-toggler {
+        border-color: rgba(255, 255, 255, 0.2);
+        border-radius: 0.5rem;
+      }
+
+      /* AEXEL brand specific styling */
+      .EX:hover {
+        color: red; /* Hover effect for 'EX' in brand name */
+      }
+      
+        body {
+        font-family: "Inter", sans-serif;
+        margin: 0;
+        padding: 0;
+        /* Background gradient */
+        background: linear-gradient(
+            to bottom,
+            #af2121 0%,
+            #0f0f0f 40%,
+            #970303 150%
+          ),
+          linear-gradient(
+            to top,
+            rgba(5, 5, 5, 0.87) 0%,
+            rgba(0, 0, 0, 0.25) 200%
+          );
+        background-blend-mode: multiply;
+        min-height: 100vh; /* Ensure body takes full viewport height */
+
+      }
+        .judul{
+            font-family: "Anton", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            margin-top: 110px;
+            margin-bottom: 40px;
+            text-align: center;
+            color: white;
+
+        }
+        .photos{
+            width: 200px;
+            border-radius: 5px;
+            display: inline-block;
+            margin-right: 15px;
+            box-shadow: 0px 0px 10px rgb(128, 126, 126);
+            margin-top: 0px;
+            margin-bottom: 115px;
+
+            
+        }
+        .groupphoto{
+            width: 1250px;
+        }
+        .p1 {
+            display: inline-block;
+            width: 350px;
+            color: white;
+        }
+        .img1 {
+            display: inline-block;
+            margin-left: 180px;
+            margin-bottom: 50px;
+        }
+        .parap {
+            display: inline-block;
+            margin-top: 40px;
+            margin-left: 60px;
+        }
+        .display-6 {
+            font-family: "";
+            color: white;
+        }
+
+
+    </style>
+</head>
+<body>
+  <nav
+      class="navbar navbar-expand-lg navbar-dark fixed-top navbar-transparent"
+    >
+      <div class="container-fluid px-4">
+        <a class="navbar-brand fw-bold fs-4" href="#">
+          A<span class="EX">EX</span>EL
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav">
+            <li class="nav-item me-4">
+              <a class="nav-link active" aria-current="page" href="https://kinkmahez.github.io/Hal1">Home</a>
+            </li>
+            <li class="nav-item me-4">
+              <a class="nav-link" href="https://kinkmahez.github.io/Hal2">Drivers</a>
+            </li>
+            <li class="nav-item me-4">
+              <a class="nav-link" href="https://kinkmahez.github.io/Hal3">Aexel Games</a>
+            </li>
+            <li class="nav-item me-4">
+              <a class="nav-link" href="https://kinkmahez.github.io/Hal4">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+
+    <div class="judul">
+        <h1 class="display-3">A<span style="color: red;">EX</span>EL GAMES</h1>
+    </div>
+
+
+    <div class="row row-cols-1 row-cols-md-3 g-4 m-4 mb-4">
+  <div class="col">
+    <div class="card h-100 shadow mb-5 bg-body-tertiary rounded">
+      <img src="final-fantasy-xvi.jpeg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">FINAL FANTASY XVI</h5>
+        <p class="card-text">FINAL FANTASY XVI memperkenalkan pemain pada kisah baru di semesta FINAL FANTASY, yang berlatar di dunia Valistea, saat perdamaian tergoyahkan oleh penyebaran Blight yang membuat kekuasaan mereka terancam hancur. Tingkatkan performa dalam fantasi gelap yang epik ini dengan DLSS yang dipercepat AI.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100 shadow mb-5 bg-body-tertiary rounded">
+      <img src="alan-awake-2-2560x1440-1.jpeg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Alan Wake 2</h5>
+        <p class="card-text">Saga Anderson datang untuk menyelidiki pembunuhan berunsur ritual di sebuah kota kecil. Alan Wake menuturkan kisah kelam untuk membentuk realitas di sekitarnya. Kedua pahlawan ini entah bagaimana saling berhubungan. Dapatkah mereka menjadi pahlawan yang diharapkan? Temukan jawabannya dengan kemampuan dan performa unggulan AEXEL.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100 shadow mb-5 bg-body-tertiary rounded">
+      <img src="black-myth-wukong.jpeg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Black Myth: Wukong</h5>
+        <p class="card-text">Black Myth: Wukong adalah RPG aksi yang berakar pada mitologi Tiongkok, dengan berdasar pada kisah Perjalanan ke Barat. Mulailah perjalanan epik sebagai Yang Ditakdirkan dan jelajahi berbagai lanskap menakjubkan, hadapi musuh yang tangguh dan lawan yang sepadan, serta kuasai seni bertarung dengan AEXEL.</p>
+      </div>
+    </div>
+  </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<div class="groupphoto">
+    <div class="parap">
+    <h2 class="display-6">
+        AEXEL. It's ON.
+    </h2>
+    <p class="p1">AEXEL adalah platform tercanggih untuk teknologi full ray tracing dan neural rendering yang merevolusi cara kita bermain dan berkreasi. Lebih dari 700 game dan aplikasi menggunakan AEXEL untuk menghadirkan grafik realistis dan kinerja luar biasa cepat dengan fitur AI mutakhir seperti DLSS Multi Frame Generation.</p>
+    </div>
+<div class="img1">
+    <img class="photos" src="left.png" alt="">
+    <img class="photos" src="right.png" alt="">
+    <img class="photos" src="paling  kanan.jpeg" alt="">
+    </div>
+</div>
+    <script src="js/bootstrap.bundle.min.js"></script>
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
